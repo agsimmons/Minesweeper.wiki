@@ -6,3 +6,5 @@ Board Creation
 
 Gameplay
 * Recursive uncover board
+* Some sort of scoring system (Elapsed time?)
+* Coordinate input, and eventually mouse input
